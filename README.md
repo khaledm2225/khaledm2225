@@ -21,7 +21,7 @@
 | Product | What it is | Company | Status |
 |---|---|---|---|
 | **Bookly** | Restaurant and café table bookings with car wash services built in, plus a venue app on iPad. I built the first version. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/sa/app/bookly/id6748840119) |
-| **Maghasel** | Multi vendor car wash marketplace with package subscriptions. Kuwait. | Maghasel International Company · Jun 2024 – Present | [Live](https://apps.apple.com/eg/app/id6627333043) |
+| **Maghasel** | Multi vendor marketplace for car wash, pet wash and laundry, with package subscriptions and 100+ vendors. Kuwait. | Maghasel International Company · Jun 2024 – Present | [Live](https://apps.apple.com/eg/app/id6627333043) |
 | **RedRamp** | Package based car wash subscription, crew comes to the customer. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/eg/app/id6479068212) |
 | **Teacher's Bag** | Runs a teacher's school day: timetable, records, grading, reminders. 5.0 rating, 20+ releases. | Freelance project · launched Apr 2024 | [Live](https://apps.apple.com/kw/app/id6474667396) |
 
