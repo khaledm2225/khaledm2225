@@ -41,7 +41,7 @@
 | **Backend and Services** | REST APIs with URLSession · Firebase · Push notifications |
 | **Payments** | Moyasar · Tap Payments · RevenueCat |
 | **Release and Tooling** | Xcode · TestFlight · App Store Connect · A/B testing via Remote Config · feature flags · Swift Package Manager · Instruments |
-| **AI Development** | Claude Code · Google ADK |
+| **AI Development** | Claude Code · Google ADK (Agent Development Kit) |
 | **Localization** | Arabic and English · right to left (RTL) layout · locale aware formatting |
 
 ---
