@@ -12,7 +12,7 @@
 - **14 iOS apps built**, **6 live on the App Store**, **5 years** shipping iOS
 - Payments, multi vendor marketplaces and Arabic right to left interfaces
 - TDD, MVVM-C and Clean Architecture throughout
-- Cairo, Egypt · open to iOS roles, remote or on site
+- Cairo, Egypt · open to iOS roles, remote, on site or relocation, including outside Egypt
 
 ---
 
