@@ -7,7 +7,7 @@
 
 # Khaled Mohammed
 
-**iOS developer. Native Swift and SwiftUI for startups in the Gulf and the US, from the first architecture decision to App Store release.**
+**iOS developer. Native Swift and SwiftUI for startups in Saudi Arabia and Kuwait, from the first architecture decision to App Store release.**
 
 - **14 iOS apps built**, **6 live on the App Store**, **5 years** shipping iOS
 - Payments, multi vendor marketplaces and Arabic right to left interfaces
@@ -34,7 +34,7 @@
 | | |
 |---|---|
 | **Languages and UI** | Swift · SwiftUI · UIKit · Cross platform: Flutter (basics) |
-| **Data** | Core Data · CloudKit · FileManager · offline first sync · Codable · JSON parsing |
+| **Data** | Core Data · CloudKit · FileManager · offline first sync |
 | **Architecture** | MVVM · MVVM-C (Coordinator) · Clean Architecture · SOLID |
 | **Concurrency** | GCD · Operations (OperationQueue) · Swift Concurrency (async/await, actors) · Combine |
 | **Testing** | TDD · unit testing with XCTest · Dependency injection |
