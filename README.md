@@ -7,7 +7,7 @@
 
 # Khaled Mohammed
 
-**iOS developer. Native Swift and SwiftUI for startups in Kuwait and Saudi Arabia, from the first architecture decision to App Store release.**
+**iOS developer. Native Swift and SwiftUI for startups in the Gulf and the US, from the first architecture decision to App Store release.**
 
 - **14 iOS apps built**, **6 live on the App Store**, **5 years** shipping iOS
 - Payments, multi vendor marketplaces and Arabic right to left interfaces
@@ -20,11 +20,10 @@
 
 | Product | What it is | Company | Status |
 |---|---|---|---|
-| **Bookly** | Restaurant and café table bookings with car wash services built in, plus a venue app on iPad. Saudi Arabia. | Abdulaziz AlTariqi Holding Company | [Live](https://apps.apple.com/sa/app/bookly/id6748840119) |
+| **Bookly** | Restaurant and café table bookings with car wash services built in, plus a venue app on iPad. I built the first version. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/sa/app/bookly/id6748840119) |
 | **Maghasel** | Multi vendor car wash marketplace with package subscriptions. Kuwait. | Maghasel International Company · Jun 2024 – Present | [Live](https://apps.apple.com/eg/app/id6627333043) |
-| **RedRamp** | Package based car wash subscription, crew comes to the customer. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Present | [Live](https://apps.apple.com/eg/app/id6479068212) |
-| **Delver** | E-commerce and delivery with instant search and map addresses. Kuwait. | Dilfer National Company · Jan 2023 – Dec 2023 | [Live](https://apps.apple.com/eg/app/id6453637847) |
-| **Teacher's Bag** | Runs a teacher's school day: timetable, records, grading, reminders. 5.0 rating, 20+ releases. | Independent contract · since Jan 2022 | [Live](https://apps.apple.com/kw/app/id6474667396) |
+| **RedRamp** | Package based car wash subscription, crew comes to the customer. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/eg/app/id6479068212) |
+| **Teacher's Bag** | Runs a teacher's school day: timetable, records, grading, reminders. 5.0 rating, 20+ releases. | Freelance project · launched Apr 2024 | [Live](https://apps.apple.com/kw/app/id6474667396) |
 
 > Client code stays private under NDA. I'm happy to walk you through the architecture, the trade-offs and every decision behind it.
 
@@ -34,14 +33,16 @@
 
 | | |
 |---|---|
-| **Language and UI** | Swift · SwiftUI · UIKit · Swift Concurrency · Combine |
-| **Architecture** | MVVM · MVVM-C · Clean Architecture · modular design |
-| **Testing** | TDD · XCTest · unit and integration tests · dependency injection |
-| **Data** | SwiftData · Core Data · CloudKit · REST (URLSession, Codable) · offline first sync |
-| **Payments** | Tap Payments · Moyasar · KNET · Apple Pay · Tabby · StoreKit 2 · RevenueCat |
-| **Platform** | Firebase · push notifications (FCM) · Algolia · Google Maps · Sign in with Apple |
-| **Release** | App Store Connect · TestFlight · Instruments · A/B testing with Remote Config |
-| **Localization** | Arabic and English · full right to left · ZATCA invoicing |
+| **Languages and UI** | Swift · SwiftUI · UIKit · Cross platform: Flutter (basics) |
+| **Data** | Core Data · CloudKit · FileManager · offline first sync · Codable · JSON parsing |
+| **Architecture** | MVVM · MVVM-C (Coordinator) · Clean Architecture · SOLID |
+| **Concurrency** | GCD · Operations (OperationQueue) · Swift Concurrency (async/await, actors) · Combine |
+| **Testing** | TDD · unit testing with XCTest · Dependency injection |
+| **Backend and Services** | REST APIs with URLSession · Firebase · Push notifications |
+| **Payments** | Moyasar · Tap Payments · RevenueCat |
+| **Release and Tooling** | Xcode · TestFlight · App Store Connect · A/B testing via Remote Config · feature flags · Swift Package Manager · Instruments |
+| **AI Development** | Claude Code · Google ADK |
+| **Localization** | Arabic and English · right to left (RTL) layout · locale aware formatting |
 
 ---
 
