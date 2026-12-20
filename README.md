@@ -9,7 +9,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-work-light.svg"><img src="profile/h-work-dark.svg" alt="Selected work: Apps people use every day." height="84"></picture>
 
-<p align="center"><img src="profile/mg0.jpg" alt="Maghasel App Store screenshot: order a car wash in one tap" width="31%">&nbsp;<img src="profile/mg1.jpg" alt="Maghasel App Store screenshot: compare car wash prices across vendors in Kuwait" width="31%">&nbsp;<img src="profile/mg2.jpg" alt="Maghasel App Store screenshot: choose a service and book a time" width="31%"></p>
+<p align="center"><img src="profile/mg0.jpg" alt="Maghasel App Store screenshot: order a car wash in one tap" width="180">&nbsp;<img src="profile/mg1.jpg" alt="Maghasel App Store screenshot: compare car wash prices across vendors in Kuwait" width="180">&nbsp;<img src="profile/mg2.jpg" alt="Maghasel App Store screenshot: choose a service and book a time" width="180"></p>
 
 <sub><code>Kuwait · car wash, pet wash and laundry</code></sub>
 
@@ -35,7 +35,7 @@ A multi vendor marketplace for car wash, pet wash and laundry, with package subs
 
 <br>
 
-<p align="center"><img src="profile/bk0.jpg" alt="Bookly App Store screenshot: discover the nearest places" width="31%">&nbsp;<img src="profile/bk1.jpg" alt="Bookly App Store screenshot: venue details with rating, location and a book now button" width="31%">&nbsp;<img src="profile/bk2.jpg" alt="Bookly App Store screenshot: pick a date and party size to book a table" width="31%"></p>
+<p align="center"><img src="profile/bk0.jpg" alt="Bookly App Store screenshot: discover the nearest places" width="180">&nbsp;<img src="profile/bk1.jpg" alt="Bookly App Store screenshot: venue details with rating, location and a book now button" width="180">&nbsp;<img src="profile/bk2.jpg" alt="Bookly App Store screenshot: pick a date and party size to book a table" width="180"></p>
 
 <sub><code>Saudi Arabia · restaurants and cafés</code></sub>
 
@@ -87,18 +87,18 @@ Freelance iOS developer, native apps for startups. BGPS Group (United States): f
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-stack-light.svg"><img src="profile/h-stack-dark.svg" alt="Stack: The tools behind the apps." height="84"></picture>
 
-| | |
-|---|---|
-| **Languages and UI** | Swift, SwiftUI, UIKit, watchOS. Cross platform: Flutter (basics) |
-| **Data** | Core Data, CloudKit, FileManager, offline first sync |
-| **Architecture** | MVVM, MVVM-C (Coordinator), Clean Architecture, SOLID |
-| **Concurrency** | GCD, Operations (OperationQueue), Swift Concurrency (async/await, actors), Combine |
-| **Testing** | TDD, unit testing with XCTest, Dependency injection |
-| **Backend and Services** | REST APIs with URLSession, Firebase, Push notifications |
-| **Payments** | Moyasar, Tap Payments, RevenueCat |
-| **Release and Tooling** | Xcode, TestFlight, App Store Connect, A/B testing via Remote Config, feature flags, Swift Package Manager, Instruments |
-| **AI Development** | Claude Code, Google ADK (Agent Development Kit) |
-| **Localization** | Arabic and English, right to left (RTL) layout, locale aware formatting |
+<table>
+<tr><td><b>Languages and UI</b></td><td>Swift, SwiftUI, UIKit, watchOS. Cross platform: Flutter (basics)</td></tr>
+<tr><td><b>Data</b></td><td>Core Data, CloudKit, FileManager, offline first sync</td></tr>
+<tr><td><b>Architecture</b></td><td>MVVM, MVVM-C (Coordinator), Clean Architecture, SOLID</td></tr>
+<tr><td><b>Concurrency</b></td><td>GCD, Operations (OperationQueue), Swift Concurrency (async/await, actors), Combine</td></tr>
+<tr><td><b>Testing</b></td><td>TDD, unit testing with XCTest, Dependency injection</td></tr>
+<tr><td><b>Backend and Services</b></td><td>REST APIs with URLSession, Firebase, Push notifications</td></tr>
+<tr><td><b>Payments</b></td><td>Moyasar, Tap Payments, RevenueCat</td></tr>
+<tr><td><b>Release and Tooling</b></td><td>Xcode, TestFlight, App Store Connect, A/B testing via Remote Config, feature flags, Swift Package Manager, Instruments</td></tr>
+<tr><td><b>AI Development</b></td><td>Claude Code, Google ADK (Agent Development Kit)</td></tr>
+<tr><td><b>Localization</b></td><td>Arabic and English, right to left (RTL) layout, locale aware formatting</td></tr>
+</table>
 
 <br>
 
