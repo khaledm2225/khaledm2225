@@ -1,51 +1,121 @@
-![Khaled Mohammed, iOS developer. Built native.](banner-studio-night.svg)
+<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs and ideas into fully functional iOS apps, end to end and test-driven, owning the release cycle and A/B testing. 14 iOS apps built, 6 live on the App Store, 5 years shipping iOS." width="100%"></a>
 
-[![Open to iOS Roles](https://img.shields.io/badge/OPEN_TO_iOS_ROLES-111111?style=for-the-badge&logo=swift&logoColor=white)](https://www.linkedin.com/in/khaledm2225/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=safari&logoColor=white)](https://khaledm2225.github.io)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaledm2225/)
-[![Email](https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaled.m2225@gmail.com)
+<p>
+<a href="https://khaledm2225.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-work-light.svg"><img src="profile/b-work-dark.svg" alt="See my work" height="44"></picture></a>&nbsp;
+<a href="mailto:khaled.m2225@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-touch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-touch-light.svg"><img src="profile/b-touch-dark.svg" alt="Get in touch" height="44"></picture></a>
+</p>
 
-# Khaled Mohammed
+<br>
 
-**iOS developer. Native Swift and SwiftUI for startups in Saudi Arabia and Kuwait, from the first architecture decision to App Store release.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-work-light.svg"><img src="profile/h-work-dark.svg" alt="Selected work: Apps people use every day." height="84"></picture>
 
-- **14 iOS apps built**, **6 live on the App Store**, **5 years** shipping iOS
-- Payments, multi vendor marketplaces and Arabic right to left interfaces
-- TDD, MVVM-C and Clean Architecture throughout
-- Cairo, Egypt · open to iOS roles, remote, on site or relocation, including outside Egypt
+<p align="center"><img src="profile/mg0.jpg" alt="Maghasel App Store screenshot: order a car wash in one tap" width="31%">&nbsp;<img src="profile/mg1.jpg" alt="Maghasel App Store screenshot: compare car wash prices across vendors in Kuwait" width="31%">&nbsp;<img src="profile/mg2.jpg" alt="Maghasel App Store screenshot: choose a service and book a time" width="31%"></p>
 
----
+<sub><code>Kuwait · car wash, pet wash and laundry</code></sub>
 
-## Shipped
+### Maghasel
 
-| Product | What it is | Company | Status |
-|---|---|---|---|
-| **Maghasel** | Multi vendor marketplace for car wash, pet wash and laundry, with package subscriptions and 100+ vendors. I also contribute to its new Flutter codebase for Android. Kuwait. | Maghasel International Company · Jun 2024 – Present | [Live](https://apps.apple.com/eg/app/id6627333043) |
-| **Maghasel Business** | The vendors' app, used by 100+ vendors to run orders and services. I turn their changing business needs into new features every release. Kuwait. | Maghasel International Company · Jun 2024 – Present | [Live](https://apps.apple.com/eg/app/maghasel-business/id6563147469) |
-| **Bookly** | Restaurant and café table bookings with car wash services built in. I built the first version. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/sa/app/bookly/id6748840119) |
-| **Bookly Business** | Venue app on iPad and iPhone to manage tables, branches and staff. I built the first version. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/sa/app/bookly-business/id6748783643) |
-| **RedRamp** | Package based car wash subscription, crew comes to the customer. Saudi Arabia. | Abdulaziz AlTariqi Holding Company · Dec 2023 – Dec 2024 | [Live](https://apps.apple.com/eg/app/id6479068212) |
-| **Teacher's Bag** | Runs a teacher's school day: timetable, records, grading, reminders. 5.0 rating, 20+ releases. | Freelance project on Upwork · Core Data and CloudKit sync | [Live](https://apps.apple.com/kw/app/id6474667396) |
+A multi vendor marketplace for car wash, pet wash and laundry, with package subscriptions, plus Maghasel Business, the app 100+ vendors use to run orders and services.
 
-> Client code stays private under NDA. I'm happy to walk you through the architecture, the trade-offs and every decision behind it.
+- Compare vendors and prices, add services to a cart, pick a time
+- Card and Apple Pay checkout through Tap Payments
+- Maghasel Business turns vendors' changing needs into new features every release
 
----
+**Role** iOS developer, Maghasel and Maghasel Business<br>
+**Stack** SwiftUI · Tap Payments · Apple Pay<br>
+**Client** Maghasel International Company
 
-## Stack
+<img src="profile/badge-app-store.svg" alt="App Store" height="36"><br>
+<a href="https://apps.apple.com/eg/app/id6627333043"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mg-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mg-as-light.svg"><img src="profile/p-mg-as-dark.svg" alt="Maghasel on the App Store" height="64"></picture></a><br>
+<a href="https://apps.apple.com/eg/app/maghasel-business/id6563147469"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mgb-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mgb-as-light.svg"><img src="profile/p-mgb-as-dark.svg" alt="Maghasel Business on the App Store" height="64"></picture></a>
+
+<img src="profile/badge-google-play.svg" alt="Google Play" height="36"><br>
+<a href="https://play.google.com/store/apps/details?id=com.maghasel_clients_2025"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mg-gp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mg-gp-light.svg"><img src="profile/p-mg-gp-dark.svg" alt="Maghasel on Google Play" height="64"></picture></a><br>
+<a href="https://play.google.com/store/apps/details?id=com.maghasel_merchants_2025"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mgb-gp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mgb-gp-light.svg"><img src="profile/p-mgb-gp-dark.svg" alt="Maghasel Business on Google Play" height="64"></picture></a>
+
+<br>
+
+<p align="center"><img src="profile/bk0.jpg" alt="Bookly App Store screenshot: discover the nearest places" width="31%">&nbsp;<img src="profile/bk1.jpg" alt="Bookly App Store screenshot: venue details with rating, location and a book now button" width="31%">&nbsp;<img src="profile/bk2.jpg" alt="Bookly App Store screenshot: pick a date and party size to book a table" width="31%"></p>
+
+<sub><code>Saudi Arabia · restaurants and cafés</code></sub>
+
+### Bookly
+
+A booking app for restaurant and café tables, with car wash services built in. Venues manage tables, branches and staff from Bookly Business on iPad.
+
+- Find nearby venues, see ratings, photos and hours, then book in a few taps
+- Card and Apple Pay checkout through Moyasar
+- Full Arabic and English, right to left throughout
+
+**Role** iOS developer, first version of Bookly and Bookly Business<br>
+**Stack** SwiftUI · MVVM-C · Moyasar · Apple Pay<br>
+**Client** Abdulaziz AlTariqi Holding Company
+
+<img src="profile/badge-app-store.svg" alt="App Store" height="36"><br>
+<a href="https://apps.apple.com/sa/app/bookly/id6748840119"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-bk-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-bk-as-light.svg"><img src="profile/p-bk-as-dark.svg" alt="Bookly on the App Store" height="64"></picture></a><br>
+<a href="https://apps.apple.com/sa/app/bookly-business/id6748783643"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-bkb-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-bkb-as-light.svg"><img src="profile/p-bkb-as-dark.svg" alt="Bookly Business on the App Store" height="64"></picture></a>
+
+<img src="profile/badge-google-play.svg" alt="Google Play" height="36"><br>
+<a href="https://play.google.com/store/apps/details?id=com.bookly.app_2026"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-bk-gp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-bk-gp-light.svg"><img src="profile/p-bk-gp-dark.svg" alt="Bookly on Google Play" height="64"></picture></a>
+
+<br>
+
+#### More on the App Store
+
+- **[RedRamp](https://apps.apple.com/app/id6479068212)** · Car wash subscriptions in Saudi Arabia, where the crew comes to the customer.
+- **[Teacher's Bag](https://apps.apple.com/app/id6474667396)** · Runs a teacher's school day: timetable, records, grading and reminders. Rated 5.0. Kuwait.
+
+> Client code stays private under NDA. I'm happy to walk you through the architecture, the trade-offs and the decisions behind any of these apps.
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-exp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-exp-light.svg"><img src="profile/h-exp-dark.svg" alt="Experience: Where I've shipped." height="84"></picture>
+
+**Maghasel International Company** · <sub>Jun 2024 – Present</sub><br>
+Built everything on iOS for the Maghasel customer and business apps in Kuwait, and a contributor to the new Flutter codebase that brought Maghasel to Android.
+
+**Abdulaziz AlTariqi Holding Company** · <sub>Dec 2023 – Dec 2024</sub><br>
+iOS developer for RedRamp end to end, and the first version of Bookly, in Saudi Arabia.
+
+**Dilfer National Company** · <sub>Jan 2023 – Dec 2023</sub><br>
+iOS developer for Delver, e-commerce and delivery in Kuwait.
+
+**Upwork** · <sub>Jan 2022 – Dec 2022</sub><br>
+Freelance iOS developer, native apps for startups. BGPS Group (United States): field operations app for the business team and technicians, with UIKit and watchOS. Teacher's Bag: a teacher's school day in one app, with Core Data and CloudKit sync.
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-stack-light.svg"><img src="profile/h-stack-dark.svg" alt="Stack: The tools behind the apps." height="84"></picture>
 
 | | |
 |---|---|
-| **Languages and UI** | Swift · SwiftUI · UIKit · watchOS · Cross platform: Flutter (basics) |
-| **Data** | Core Data · CloudKit · FileManager · offline first sync |
-| **Architecture** | MVVM · MVVM-C (Coordinator) · Clean Architecture · SOLID |
-| **Concurrency** | GCD · Operations (OperationQueue) · Swift Concurrency (async/await, actors) · Combine |
-| **Testing** | TDD · unit testing with XCTest · Dependency injection |
-| **Backend and Services** | REST APIs with URLSession · Firebase · Push notifications |
-| **Payments** | Moyasar · Tap Payments · RevenueCat |
-| **Release and Tooling** | Xcode · TestFlight · App Store Connect · A/B testing via Remote Config · feature flags · Swift Package Manager · Instruments |
-| **AI Development** | Claude Code · Google ADK (Agent Development Kit) |
-| **Localization** | Arabic and English · right to left (RTL) layout · locale aware formatting |
+| **Languages and UI** | Swift, SwiftUI, UIKit, watchOS. Cross platform: Flutter (basics) |
+| **Data** | Core Data, CloudKit, FileManager, offline first sync |
+| **Architecture** | MVVM, MVVM-C (Coordinator), Clean Architecture, SOLID |
+| **Concurrency** | GCD, Operations (OperationQueue), Swift Concurrency (async/await, actors), Combine |
+| **Testing** | TDD, unit testing with XCTest, Dependency injection |
+| **Backend and Services** | REST APIs with URLSession, Firebase, Push notifications |
+| **Payments** | Moyasar, Tap Payments, RevenueCat |
+| **Release and Tooling** | Xcode, TestFlight, App Store Connect, A/B testing via Remote Config, feature flags, Swift Package Manager, Instruments |
+| **AI Development** | Claude Code, Google ADK (Agent Development Kit) |
+| **Localization** | Arabic and English, right to left (RTL) layout, locale aware formatting |
 
----
+<br>
 
-**[khaledm2225.github.io](https://khaledm2225.github.io)** · [LinkedIn](https://www.linkedin.com/in/khaledm2225/) · [khaled.m2225@gmail.com](mailto:khaled.m2225@gmail.com) · [+20 112 700 0301](tel:+201127000301)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-bring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-bring-light.svg"><img src="profile/h-bring-dark.svg" alt="What I bring: More than screens." height="84"></picture>
+
+<img src="profile/bring.svg" alt="Payments that just work: Moyasar, Tap Payments, Apple Pay, RevenueCat. Right to left, done right: Arabic and English, RTL layout. Built to last: MVVM-C, Clean Architecture, SOLID, TDD, XCTest, Swift Concurrency. From idea to the App Store: 14 apps built and 6 live." width="100%">
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-contact-light.svg"><img src="profile/h-contact-dark.svg" alt="Let's build the next one." height="84"></picture>
+
+Open to iOS roles, remote, on site or relocation, including outside Egypt. Based in Cairo, Egypt. [+20 112 700 0301](tel:+201127000301)
+
+<p>
+<a href="mailto:khaled.m2225@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-mail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-mail-light.svg"><img src="profile/b-mail-dark.svg" alt="khaled.m2225@gmail.com" height="44"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/khaledm2225/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-li-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-li-light.svg"><img src="profile/b-li-dark.svg" alt="LinkedIn" height="44"></picture></a>&nbsp;
+<a href="https://khaledm2225.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-site-light.svg"><img src="profile/b-site-dark.svg" alt="Portfolio" height="44"></picture></a>
+</p>
+
+<sub>© 2026 Khaled Mohammed · App names and screenshots belong to their owners.</sub>
