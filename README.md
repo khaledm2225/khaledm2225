@@ -9,7 +9,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-work-light.svg"><img src="profile/h-work-dark.svg" alt="Selected work: Apps people use every day." height="84"></picture>
 
-<p align="center"><img src="profile/mg0.jpg" alt="Maghasel App Store screenshot: order a car wash in one tap" width="180">&nbsp;<img src="profile/mg1.jpg" alt="Maghasel App Store screenshot: compare car wash prices across vendors in Kuwait" width="180">&nbsp;<img src="profile/mg2.jpg" alt="Maghasel App Store screenshot: choose a service and book a time" width="180"></p>
+<p align="center"><img src="profile/mg-shots.webp" alt="Maghasel App Store screenshot: order a car wash in one tap; Maghasel App Store screenshot: compare car wash prices across vendors in Kuwait; Maghasel App Store screenshot: choose a service and book a time" width="560"></p>
 
 <sub><code>Kuwait · car wash, pet wash and laundry</code></sub>
 
@@ -35,7 +35,7 @@ A multi vendor marketplace for car wash, pet wash and laundry, with package subs
 
 <br>
 
-<p align="center"><img src="profile/bk0.jpg" alt="Bookly App Store screenshot: discover the nearest places" width="180">&nbsp;<img src="profile/bk1.jpg" alt="Bookly App Store screenshot: venue details with rating, location and a book now button" width="180">&nbsp;<img src="profile/bk2.jpg" alt="Bookly App Store screenshot: pick a date and party size to book a table" width="180"></p>
+<p align="center"><img src="profile/bk-shots.webp" alt="Bookly App Store screenshot: discover the nearest places; Bookly App Store screenshot: venue details with rating, location and a book now button; Bookly App Store screenshot: pick a date and party size to book a table" width="560"></p>
 
 <sub><code>Saudi Arabia · restaurants and cafés</code></sub>
 
