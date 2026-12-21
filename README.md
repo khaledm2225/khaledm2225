@@ -1,4 +1,4 @@
-<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs and ideas into fully functional iOS apps, end to end and test-driven, owning the release cycle and A/B testing. 14 iOS apps built, 6 live on the App Store, 5 years shipping iOS." width="100%"></a>
+<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs and ideas into fully functional iOS apps, end to end and test-driven, owning the release cycle and A/B testing. 14 iOS apps built, 5 live on the App Store, 5 years shipping iOS." width="100%"></a>
 
 <p>
 <a href="https://khaledm2225.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-work-light.svg"><img src="profile/b-work-dark.svg" alt="See my work" height="44"></picture></a>&nbsp;
@@ -62,7 +62,6 @@ A booking app for restaurant and café tables, with car wash services built in. 
 
 #### More on the App Store
 
-- **[RedRamp](https://apps.apple.com/app/id6479068212)** · Car wash subscriptions in Saudi Arabia, where the crew comes to the customer.
 - **[Teacher's Bag](https://apps.apple.com/app/id6474667396)** · Runs a teacher's school day: timetable, records, grading and reminders. Rated 5.0. Kuwait.
 
 > Client code stays private under NDA. I'm happy to walk you through the architecture, the trade-offs and the decisions behind any of these apps.
@@ -104,7 +103,7 @@ Freelance iOS developer, native apps for startups. BGPS Group (United States): f
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-bring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-bring-light.svg"><img src="profile/h-bring-dark.svg" alt="What I bring: More than screens." height="84"></picture>
 
-<img src="profile/bring.svg" alt="Payments that just work: Moyasar, Tap Payments, Apple Pay, RevenueCat. Right to left, done right: Arabic and English, RTL layout. Built to last: MVVM-C, Clean Architecture, SOLID, TDD, XCTest, Swift Concurrency. From idea to the App Store: 14 apps built and 6 live." width="100%">
+<img src="profile/bring.svg" alt="Payments that just work: Moyasar, Tap Payments, Apple Pay, RevenueCat. Right to left, done right: Arabic and English, RTL layout. Built to last: MVVM-C, Clean Architecture, SOLID, TDD, XCTest, Swift Concurrency. From idea to the App Store: 14 apps built and 5 live." width="100%">
 
 <br>
 
