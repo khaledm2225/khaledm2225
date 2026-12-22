@@ -15,13 +15,13 @@
 
 ### Maghasel
 
-A multi vendor marketplace for car wash, pet wash and laundry, with package subscriptions, plus Maghasel Business, the app 100+ vendors use to run orders and services.
+A multi vendor marketplace for car wash, pet wash and laundry, with package subscriptions, plus Maghasel Business, the app 100+ vendors use to run orders and services. A third app, an internal dashboard for the business team and management, stays off the App Store.
 
 - Compare vendors and prices, add services to a cart, pick a time
 - Card and Apple Pay checkout through Tap Payments
 - Maghasel Business turns vendors' changing needs into new features every release
 
-**Role** iOS developer, Maghasel and Maghasel Business<br>
+**Role** iOS developer, Maghasel, Maghasel Business and the internal dashboard<br>
 **Stack** SwiftUI · Tap Payments · Apple Pay<br>
 **Client** Maghasel International Company
 
@@ -41,13 +41,13 @@ A multi vendor marketplace for car wash, pet wash and laundry, with package subs
 
 ### Bookly
 
-A booking app for restaurant and café tables, with car wash services built in. Venues manage tables, branches and staff from Bookly Business on iPad.
+A booking app for restaurant and café tables, with car wash services built in. Venues manage tables, branches and staff from Bookly Business on iPad. Two more apps stay in house and off the App Store: a dashboard for the business team and management, and an app for drivers.
 
 - Find nearby venues, see ratings, photos and hours, then book in a few taps
 - Card and Apple Pay checkout through Moyasar
 - Full Arabic and English, right to left throughout
 
-**Role** iOS developer, first version of Bookly and Bookly Business<br>
+**Role** iOS developer, first version of Bookly and Bookly Business, plus the internal dashboard and drivers apps<br>
 **Stack** SwiftUI · MVVM-C · Moyasar · Apple Pay<br>
 **Client** Abdulaziz AlTariqi Holding Company
 
@@ -71,10 +71,10 @@ A booking app for restaurant and café tables, with car wash services built in. 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-exp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-exp-light.svg"><img src="profile/h-exp-dark.svg" alt="Experience: Where I've shipped." height="84"></picture>
 
 **Maghasel International Company** · <sub>Jun 2024 – Present</sub><br>
-Built everything on iOS for the Maghasel customer and business apps in Kuwait, and a contributor to the new Flutter codebase that brought Maghasel to Android.
+Built everything on iOS for the Maghasel customer, vendor and internal dashboard apps in Kuwait, and a contributor to the new Flutter codebase that brought Maghasel to Android.
 
 **Abdulaziz AlTariqi Holding Company** · <sub>Dec 2023 – Dec 2024</sub><br>
-iOS developer for RedRamp end to end, and the first version of Bookly, in Saudi Arabia.
+iOS developer for RedRamp end to end, and for Bookly: the first version of the customer and venue apps, plus the internal dashboard and drivers apps, in Saudi Arabia.
 
 **Dilfer National Company** · <sub>Jan 2023 – Dec 2023</sub><br>
 iOS developer for Delver, e-commerce and delivery in Kuwait.
