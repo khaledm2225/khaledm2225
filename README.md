@@ -1,4 +1,4 @@
-<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs and ideas into fully functional iOS apps, end to end and test-driven, owning the release cycle and A/B testing. 14 iOS apps built, 5 live on the App Store, 5 years shipping iOS." width="100%"></a>
+<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs into iOS apps that ship, built end to end, test-driven, and improved with every release. 14 iOS apps built, 5 live on the App Store, 5 years shipping iOS." width="100%"></a>
 
 <p>
 <a href="https://khaledm2225.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-work-light.svg"><img src="profile/b-work-dark.svg" alt="See my work" height="44"></picture></a>&nbsp;
