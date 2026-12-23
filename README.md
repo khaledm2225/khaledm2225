@@ -1,4 +1,4 @@
-<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs into iOS apps that ship, built end to end, test-driven, and improved with every release. 14 iOS apps built, 5 live on the App Store, 5 years shipping iOS." width="100%"></a>
+<a href="https://khaledm2225.github.io"><img src="profile/hero.svg" alt="Khaled Mohammed, iOS Developer. I turn business needs into iOS apps that ship, built end to end, test-driven, and improved with every release. 11 iOS apps built, 5 live on the App Store, 5 years shipping iOS." width="100%"></a>
 
 <p>
 <a href="https://khaledm2225.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/b-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/b-work-light.svg"><img src="profile/b-work-dark.svg" alt="See my work" height="44"></picture></a>&nbsp;
@@ -74,7 +74,7 @@ A booking app for restaurant and café tables, with car wash services built in. 
 Built everything on iOS for the Maghasel customer, vendor and internal dashboard apps in Kuwait, and a contributor to the new Flutter codebase that brought Maghasel to Android.
 
 **Abdulaziz AlTariqi Holding Company** · <sub>Dec 2023 – Dec 2024</sub><br>
-iOS developer for RedRamp end to end, and for Bookly: the first version of the customer and venue apps, plus the internal dashboard and drivers apps, in Saudi Arabia.
+iOS developer for Bookly: the first version of the customer and venue apps, plus the internal dashboard and drivers apps, in Saudi Arabia. Built RedRamp end to end as 3 apps, later merged into Bookly.
 
 **Dilfer National Company** · <sub>Jan 2023 – Dec 2023</sub><br>
 iOS developer for Delver, e-commerce and delivery in Kuwait.
@@ -103,7 +103,7 @@ Freelance iOS developer, native apps for startups. BGPS Group (United States): f
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-bring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-bring-light.svg"><img src="profile/h-bring-dark.svg" alt="What I bring: More than screens." height="84"></picture>
 
-<img src="profile/bring.svg" alt="Payments that just work: Moyasar, Tap Payments, Apple Pay, RevenueCat. Right to left, done right: Arabic and English, RTL layout. Built to last: MVVM-C, Clean Architecture, SOLID, TDD, XCTest, Swift Concurrency. From idea to the App Store: 14 apps built and 5 live." width="100%">
+<img src="profile/bring.svg" alt="Payments that just work: Moyasar, Tap Payments, Apple Pay, RevenueCat. Right to left, done right: Arabic and English, RTL layout. Built to last: MVVM-C, Clean Architecture, SOLID, TDD, XCTest, Swift Concurrency. From idea to the App Store: 11 apps built and 5 live." width="100%">
 
 <br>
 
