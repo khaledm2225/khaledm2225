@@ -66,6 +66,8 @@ A booking app for restaurant and café tables, with car wash services built in. 
 
 > Client code stays private under NDA. I'm happy to walk you through the architecture, the trade-offs and the decisions behind any of these apps.
 
+**[saymode](https://github.com/khaledm2225/saymode-ios-firebase-hackathon)** · An AI language tutor for iPhone. Apple's on-device model answers first, Gemini is the fallback. SwiftUI, Swift 6, Clean Architecture, 286 unit tests. Open source.
+
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/h-exp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/h-exp-light.svg"><img src="profile/h-exp-dark.svg" alt="Experience: Where I've shipped." height="84"></picture>
