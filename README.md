@@ -26,8 +26,8 @@ A multi vendor marketplace for car wash, pet wash and laundry, with package subs
 **Client** Maghasel International Company
 
 <img src="profile/badge-app-store.svg" alt="App Store" height="36"><br>
-<a href="https://apps.apple.com/eg/app/id6627333043"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mg-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mg-as-light.svg"><img src="profile/p-mg-as-dark.svg" alt="Maghasel on the App Store" height="64"></picture></a><br>
-<a href="https://apps.apple.com/eg/app/maghasel-business/id6563147469"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mgb-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mgb-as-light.svg"><img src="profile/p-mgb-as-dark.svg" alt="Maghasel Business on the App Store" height="64"></picture></a>
+<a href="https://apps.apple.com/kw/app/id6627333043"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mg-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mg-as-light.svg"><img src="profile/p-mg-as-dark.svg" alt="Maghasel on the App Store" height="64"></picture></a><br>
+<a href="https://apps.apple.com/kw/app/maghasel-business/id6563147469"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mgb-as-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mgb-as-light.svg"><img src="profile/p-mgb-as-dark.svg" alt="Maghasel Business on the App Store" height="64"></picture></a>
 
 <img src="profile/badge-google-play.svg" alt="Google Play" height="36"><br>
 <a href="https://play.google.com/store/apps/details?id=com.maghasel_clients_2025"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/p-mg-gp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/p-mg-gp-light.svg"><img src="profile/p-mg-gp-dark.svg" alt="Maghasel on Google Play" height="64"></picture></a><br>
@@ -62,7 +62,7 @@ A booking app for restaurant and café tables, with car wash services built in. 
 
 #### More on the App Store
 
-- **[Teacher's Bag](https://apps.apple.com/app/id6474667396)** · Runs a teacher's school day: timetable, records, grading and reminders. Rated 5.0. Kuwait.
+- **[Teacher's Bag](https://apps.apple.com/kw/app/id6474667396)** · Runs a teacher's school day: timetable, records, grading and reminders. Rated 5.0. Kuwait.
 
 > Client code stays private under NDA. I'm happy to walk you through the architecture, the trade-offs and the decisions behind any of these apps.
 
