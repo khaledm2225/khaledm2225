@@ -48,7 +48,7 @@ A booking app for restaurant and café tables, with car wash services built in. 
 - Full Arabic and English, right to left throughout
 
 **Role** iOS developer, first version of Bookly and Bookly Business, plus the internal dashboard and drivers apps<br>
-**Stack** SwiftUI · MVVM-C · Moyasar · Apple Pay<br>
+**Stack** Swift · SwiftUI · Combine · MVVM · Clean Architecture · Moyasar · Apple Pay<br>
 **Client** Abdulaziz AlTariqi Holding Company
 
 <img src="profile/badge-app-store.svg" alt="App Store" height="36"><br>
@@ -79,10 +79,10 @@ Built everything on iOS for the Maghasel customer, vendor and internal dashboard
 iOS developer for Bookly: the first version of the customer and venue apps, plus the internal dashboard and drivers apps, in Saudi Arabia. Built RedRamp end to end as 3 apps, later merged into Bookly.
 
 **Dilfer National Company** · <sub>Jan 2023 – Dec 2023</sub><br>
-iOS developer for Delver, e-commerce and delivery in Kuwait.
+iOS developer for Delver, 3 Swift apps for e-commerce and delivery in Kuwait.
 
 **Upwork** · <sub>Jan 2022 – Dec 2022</sub><br>
-Freelance iOS developer, native apps for startups. BGPS Group (United States): field operations app for the business team and technicians, with UIKit and watchOS. Teacher's Bag: a teacher's school day in one app, with Core Data and CloudKit sync.
+Freelance iOS developer, native apps for startups. BGPS Group (United States): field operations app for the business team and technicians, with Swift, UIKit and watchOS. Teacher's Bag: a teacher's school day in one app, with Core Data and CloudKit sync.
 
 <br>
 
@@ -96,7 +96,7 @@ Freelance iOS developer, native apps for startups. BGPS Group (United States): f
 <tr><td><b>Testing</b></td><td>TDD, unit testing with XCTest, Dependency injection</td></tr>
 <tr><td><b>Backend and Services</b></td><td>REST APIs with URLSession, Firebase, Push notifications</td></tr>
 <tr><td><b>Payments</b></td><td>Moyasar, Tap Payments, RevenueCat</td></tr>
-<tr><td><b>Release and Tooling</b></td><td>Xcode, TestFlight, App Store Connect, A/B testing via Remote Config, feature flags, Swift Package Manager, Instruments</td></tr>
+<tr><td><b>Release and Tooling</b></td><td>Xcode, Git, TestFlight, App Store Connect, A/B testing via Remote Config, feature flags, Swift Package Manager, Instruments</td></tr>
 <tr><td><b>AI Development</b></td><td>Claude Code, Google ADK (Agent Development Kit)</td></tr>
 <tr><td><b>Localization</b></td><td>Arabic and English, right to left (RTL) layout, locale aware formatting</td></tr>
 </table>
